@@ -1,0 +1,8 @@
+//以下内容为互联网收集，只为自用。
+{ "storeHouse": [ 
+    {
+      "sourceName": "🍈自用仓库",
+      "sourceUrl": "https://zouguohui.github.io/tv/dc.txt"
+    }
+    ]
+}
