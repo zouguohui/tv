@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "备用1💜线路",
+      "url": "https://zouguohui.github.io/tv/lns.json"
+    },
+    {
+      "name": "备用2💜线路",
+      "url": "https://zouguohui.github.io/tv/aiwex.json"
+    }
+  ]
+}
